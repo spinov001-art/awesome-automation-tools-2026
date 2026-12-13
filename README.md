@@ -93,6 +93,7 @@
 - [Loops](https://loops.so) — Email for SaaS companies
 - [Customer.io](https://customer.io) — Messaging automation
 - [Brevo](https://brevo.com) — Marketing automation suite
+- [FairValid](https://fairvalid.com) — Hosted API/MCP checks for supplied email addresses and bulk lists; account and limited shared credits required
 
 ## Social Media Automation
 
