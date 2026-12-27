@@ -101,6 +101,7 @@
 - [Later](https://later.com) — Social media scheduling
 - [Typefully](https://typefully.com) — Twitter/X thread scheduler
 - [Publer](https://publer.io) — Multi-platform posting
+- [Sofia](https://www.sofia-post.com/en) — Schedule social posts from photos sent via WhatsApp
 
 ## Data Pipeline Automation
 
